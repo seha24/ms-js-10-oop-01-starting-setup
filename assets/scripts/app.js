@@ -1,18 +1,23 @@
+class Product {
+  title = 'DEFAULT';
+  imageUrl;
+  description;
+  price;
+
+  constructor(title, image, desc, price) {
+    this.title = title;
+    this.imageUrl = image;
+    this.description = desc;
+    this.price = price;
+  }
+}
+
+// console.log(new Product());
+
 const productList = {
   products: [
-    {
-      title: 'A Pillow',
-      imageUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShZieT855g2gQKMIZFB_roAxK9c701GU2sGw&s',
-      price: 19.99,
-      description: 'A soft pillow!',
-    },
-
-    {
-      title: 'A Carpet',
-      imageUrl: 'https://m.media-amazon.com/images/I/9180MtR7c7L._AC_SL1500_.jpg',
-      price: 99.99,
-      description: 'A carpet which you might like!',
-    },
+    new Product('A Pillow', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShZieT855g2gQKMIZFB_roAxK9c701GU2sGw&s', 19.99, 'A soft pillow!'),
+    new Product('A Carpet', 'https://m.media-amazon.com/images/I/9180MtR7c7L._AC_SL1500_.jpg', 99.99, 'A carpet which you might like!'),
   ],
 
   render() {
